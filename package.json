@@ -1,0 +1,13 @@
+{
+  "name": "mcp-plugin-qr",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --var PLUGIN_DEPLOYED_AT:$(node -e \"console.log(new Date().toISOString())\")"
+  },
+  "devDependencies": {
+    "wrangler": "^4.68.0"
+  }
+}
