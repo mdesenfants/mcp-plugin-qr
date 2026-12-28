@@ -4,11 +4,15 @@
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/mdesenfants/mcp-plugin-qr)
 
-## MCP Tools
+## Why It Exists (LLM Guardrail)
 
-- `qr_generate` — Standard or decorative QR code for any URL or text
-- `qr_wifi` — Wi-Fi onboarding QR code (`WPA`, `WEP`, `nopass`)
-- `qr_vcard` — vCard 3.0 contact QR code
+LLMs cannot reliably draw scannable Reed-Solomon QR matrices or enforce error-correction margins when adding center badges. This plugin generates verified SVG/PNG QR codes on the edge.
+
+## MCP Tools & Examples
+
+- `qr_generate` — `{"data":"https://example.com","logo_text":"MCP","preset":"ocean"}` (auto-raises EC to `H`)
+- `qr_wifi` — `{"ssid":"GuestNet","encryption":"WPA","password":"secret"}`
+- `qr_vcard` — `{"name":"Ada Lovelace","email":"ada@example.org"}`
 
 ## Endpoints
 
