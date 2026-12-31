@@ -1,6 +1,6 @@
 # mcp-plugin-qr
 
-1-click Cloudflare Workers plugin for [mcp-core](https://github.com/mdesenfants/mcp-core): a zero-dependency pure-JS decorative QR code generator (URL/text, Wi-Fi onboarding, vCard 3.0) with 6 themes, custom dot/eye styles, center badges, CTA frames, and an interactive SVG/PNG viewer.
+1-click Cloudflare Workers plugin for [mcp-core](https://github.com/mdesenfants/mcp-core): a zero-dependency pure-JS decorative QR code generator (URL/text, Wi-Fi onboarding, vCard 3.0) with built-in themes, custom dot/eye styles, center badges, CTA frames, and an interactive SVG/PNG viewer.
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/mdesenfants/mcp-plugin-qr)
 
